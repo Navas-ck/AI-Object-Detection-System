@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+motor
+python-multipart
+transformers
+torch
+pillow
+pydantic
+pydantic-settings
+streamlit
+websocket-client
+requests
+websockets
+sentence_transformers
